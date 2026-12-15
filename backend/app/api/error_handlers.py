@@ -79,7 +79,7 @@ async def unexpected_exception_handler(request: Request, exc: Exception) -> JSON
 
 
 async def database_exception_handler(request: Request, exc: SQLAlchemyError) -> JSONResponse:
-    logger.error("Database error on %s %s: %s", request.method, request.url.path, type(exc).__name__)
+    logger.error("Database error on %s %s: %s (%s)", request.method, request.url.path, type(exc).__name__, str(getattr(exc, "orig", exc)))
     return JSONResponse(
         status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
         content={"error": {"code": "database_error", "message": "Data service is temporarily unavailable"}},
