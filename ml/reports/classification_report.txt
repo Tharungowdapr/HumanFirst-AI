@@ -1,0 +1,16 @@
+                   precision    recall  f1-score   support
+
+            lying       0.67      0.98      0.80       496
+          sitting       0.93      0.95      0.94       350
+         standing       0.85      0.55      0.67       508
+          walking       0.90      0.96      0.93       650
+          running       0.97      0.90      0.94       200
+          cycling       0.99      0.96      0.98       480
+   nordic_walking       0.98      0.76      0.86       575
+ ascending_stairs       0.89      0.89      0.89       292
+descending_stairs       0.58      0.78      0.66       209
+     rope_jumping       0.97      0.78      0.87        87
+
+         accuracy                           0.86      3847
+        macro avg       0.87      0.85      0.85      3847
+     weighted avg       0.88      0.86      0.86      3847

@@ -1,0 +1,24 @@
+flowchart TB
+    subgraph Browser["Browser"]
+        UI["Next.js dashboard<br/>React Query + in-memory JWT"]
+    end
+
+    subgraph Backend["FastAPI backend"]
+        API["v1 routers<br/>auth / workers / alerts / analytics"]
+        SVC["Services<br/>ingestion / scheduling / simulation"]
+        AI["AI<br/>features / scaler / RF / risk / SHAP"]
+        WS["WebSocket manager<br/>org-scoped fan-out"]
+        DB[("SQLite or PostgreSQL")]
+    end
+
+    SIM["Synthetic simulator<br/>8 scenarios"]
+
+    UI -->|"relative /api/v1/*"| API
+    UI -->|"WS /api/v1/ws?token=..."| WS
+    SIM -->|"SIMULATED sensor readings"| API
+    API --> SVC
+    SVC --> AI
+    SVC <--> DB
+    AI -->|"assessment + explanation"| SVC
+    SVC -->|"alerts + recommendations"| DB
+    SVC --> WS

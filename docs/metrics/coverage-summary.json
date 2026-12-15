@@ -1,0 +1,43 @@
+{
+  "verified_at": "2026-11-28",
+  "backend": {
+    "command": "cd backend && python -m pytest -q --cov=app --cov-report=json --cov-report=term",
+    "tests_passed": 15,
+    "files_measured": 71,
+    "statements": 3080,
+    "covered_statements": 2302,
+    "statement_coverage_percent": 74.74
+  },
+  "ml": {
+    "command": "cd ml && python -m pytest -q --cov=src --cov-report=json --cov-report=term",
+    "tests_passed": 11,
+    "files_measured": 8,
+    "statements": 945,
+    "covered_statements": 353,
+    "statement_coverage_percent": 37.35
+  },
+  "frontend": {
+    "command": "cd frontend && npm test -- --runInBand --coverage --coverageReporters=json-summary --coverageReporters=text",
+    "test_suites_passed": 5,
+    "tests_passed": 21,
+    "files_measured": 5,
+    "statements": 155,
+    "covered_statements": 135,
+    "statement_coverage_percent": 87.09,
+    "lines": 142,
+    "covered_lines": 126,
+    "line_coverage_percent": 88.73,
+    "functions": 36,
+    "covered_functions": 31,
+    "function_coverage_percent": 86.11,
+    "branches": 57,
+    "covered_branches": 35,
+    "branch_coverage_percent": 61.4
+  },
+  "e2e": {
+    "command": "cd frontend && npm run test:e2e",
+    "tests_passed": 10,
+    "coverage": "not instrumented (browser workflow suite)"
+  },
+  "note": "Coverage is reported, not enforced as a CI threshold. ML includes CLI/data-prep scripts that are exercised by the pipeline rather than unit tests."
+}

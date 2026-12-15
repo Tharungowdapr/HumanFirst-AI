@@ -1,0 +1,51 @@
+# Activity Recognition Baseline Configuration — HumanFirst AI
+
+experiment:
+  name: "pamap2_activity_baseline"
+  version: "1.0.0"
+  random_state: 42
+
+data:
+  features_path: "data/processed/features.parquet"
+  feature_names_path: "data/processed/feature_names.json"
+  label_encoder_path: "data/processed/label_encoder.joblib"
+  activity_mapping_path: "data/processed/activity_mapping.json"
+  window_size: 200
+  stride: 100
+  sampling_rate_hz: 100
+
+split:
+  strategy: "subject_independent"
+  # PAMAP2 subjects: 101..109 (subject 109 has limited data; 107 & 108 held out for test)
+  test_subjects: [107, 108]
+  fallback_test_fraction: 0.25
+
+preprocessing:
+  scaler: "StandardScaler"
+
+model:
+  type: "random_forest"
+  random_forest:
+    n_estimators: 200
+    max_depth: 20
+    min_samples_split: 5
+    min_samples_leaf: 2
+    class_weight: "balanced_subsample"
+    n_jobs: -1
+    random_state: 42
+  xgboost:
+    n_estimators: 200
+    max_depth: 6
+    learning_rate: 0.1
+    subsample: 0.8
+    colsample_bytree: 0.8
+    eval_metric: "mlogloss"
+    n_jobs: -1
+    random_state: 42
+
+artifacts:
+  output_dir: "artifacts"
+  model_file: "activity_model.joblib"
+  pipeline_file: "feature_pipeline.joblib"
+  label_encoder_file: "label_encoder.joblib"
+  metadata_file: "model_metadata.json"

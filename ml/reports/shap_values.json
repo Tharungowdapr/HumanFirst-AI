@@ -1,0 +1,556 @@
+{
+  "explainer": "TreeExplainer",
+  "model_type": "random_forest",
+  "n_samples_explained": 200,
+  "top_global_features": [
+    {
+      "rank": 1,
+      "feature": "imu_chest_acc1_z__mean",
+      "mean_abs_shap": 0.014013,
+      "model_importance": 0.050066
+    },
+    {
+      "rank": 2,
+      "feature": "imu_chest_acc1_y__max",
+      "mean_abs_shap": 0.011226,
+      "model_importance": 0.040894
+    },
+    {
+      "rank": 3,
+      "feature": "imu_chest_acc1_y__energy",
+      "mean_abs_shap": 0.010717,
+      "model_importance": 0.040752
+    },
+    {
+      "rank": 4,
+      "feature": "heart_rate__energy",
+      "mean_abs_shap": 0.010624,
+      "model_importance": 0.02883
+    },
+    {
+      "rank": 5,
+      "feature": "heart_rate__mean",
+      "mean_abs_shap": 0.010429,
+      "model_importance": 0.029343
+    },
+    {
+      "rank": 6,
+      "feature": "imu_chest_acc1_y__std",
+      "mean_abs_shap": 0.010066,
+      "model_importance": 0.03543
+    },
+    {
+      "rank": 7,
+      "feature": "imu_chest_acc1_z__max",
+      "mean_abs_shap": 0.00958,
+      "model_importance": 0.038735
+    },
+    {
+      "rank": 8,
+      "feature": "imu_chest_acc1_y__min",
+      "mean_abs_shap": 0.009324,
+      "model_importance": 0.037407
+    },
+    {
+      "rank": 9,
+      "feature": "heart_rate__min",
+      "mean_abs_shap": 0.009224,
+      "model_importance": 0.023343
+    },
+    {
+      "rank": 10,
+      "feature": "heart_rate__max",
+      "mean_abs_shap": 0.008862,
+      "model_importance": 0.028183
+    },
+    {
+      "rank": 11,
+      "feature": "imu_chest_acc1_y__range",
+      "mean_abs_shap": 0.008561,
+      "model_importance": 0.039819
+    },
+    {
+      "rank": 12,
+      "feature": "imu_hand_acc1_y__energy",
+      "mean_abs_shap": 0.008502,
+      "model_importance": 0.03479
+    },
+    {
+      "rank": 13,
+      "feature": "imu_chest_acc1_z__min",
+      "mean_abs_shap": 0.008469,
+      "model_importance": 0.034627
+    },
+    {
+      "rank": 14,
+      "feature": "imu_hand_acc1_y__max",
+      "mean_abs_shap": 0.006528,
+      "model_importance": 0.033688
+    },
+    {
+      "rank": 15,
+      "feature": "imu_hand_acc1_x__mean",
+      "mean_abs_shap": 0.006301,
+      "model_importance": 0.023073
+    },
+    {
+      "rank": 16,
+      "feature": "imu_hand_acc1_y__range",
+      "mean_abs_shap": 0.006252,
+      "model_importance": 0.032153
+    },
+    {
+      "rank": 17,
+      "feature": "imu_hand_acc1_y__mean",
+      "mean_abs_shap": 0.006207,
+      "model_importance": 0.020804
+    },
+    {
+      "rank": 18,
+      "feature": "imu_hand_acc1_x__energy",
+      "mean_abs_shap": 0.005645,
+      "model_importance": 0.0206
+    },
+    {
+      "rank": 19,
+      "feature": "imu_hand_acc1_z__mean",
+      "mean_abs_shap": 0.005066,
+      "model_importance": 0.018603
+    },
+    {
+      "rank": 20,
+      "feature": "imu_hand_acc1_x__max",
+      "mean_abs_shap": 0.004889,
+      "model_importance": 0.019869
+    }
+  ],
+  "per_class_top_features": {
+    "lying": [
+      {
+        "feature": "imu_chest_acc1_z__mean",
+        "mean_abs_shap": 0.042764
+      },
+      {
+        "feature": "imu_chest_acc1_z__min",
+        "mean_abs_shap": 0.030447
+      },
+      {
+        "feature": "imu_chest_acc1_z__max",
+        "mean_abs_shap": 0.029674
+      },
+      {
+        "feature": "imu_chest_acc1_y__energy",
+        "mean_abs_shap": 0.019754
+      },
+      {
+        "feature": "imu_chest_acc1_y__max",
+        "mean_abs_shap": 0.015319
+      },
+      {
+        "feature": "heart_rate__mean",
+        "mean_abs_shap": 0.01403
+      },
+      {
+        "feature": "heart_rate__energy",
+        "mean_abs_shap": 0.013454
+      },
+      {
+        "feature": "heart_rate__min",
+        "mean_abs_shap": 0.013364
+      },
+      {
+        "feature": "imu_chest_acc1_y__mean",
+        "mean_abs_shap": 0.012158
+      },
+      {
+        "feature": "heart_rate__max",
+        "mean_abs_shap": 0.010989
+      }
+    ],
+    "sitting": [
+      {
+        "feature": "heart_rate__energy",
+        "mean_abs_shap": 0.023723
+      },
+      {
+        "feature": "heart_rate__mean",
+        "mean_abs_shap": 0.022264
+      },
+      {
+        "feature": "heart_rate__min",
+        "mean_abs_shap": 0.020893
+      },
+      {
+        "feature": "heart_rate__max",
+        "mean_abs_shap": 0.017777
+      },
+      {
+        "feature": "imu_chest_acc1_z__mean",
+        "mean_abs_shap": 0.014923
+      },
+      {
+        "feature": "imu_hand_acc1_x__min",
+        "mean_abs_shap": 0.014777
+      },
+      {
+        "feature": "imu_chest_acc1_y__max",
+        "mean_abs_shap": 0.014194
+      },
+      {
+        "feature": "imu_hand_acc1_x__mean",
+        "mean_abs_shap": 0.012201
+      },
+      {
+        "feature": "imu_hand_acc1_x__energy",
+        "mean_abs_shap": 0.011393
+      },
+      {
+        "feature": "imu_chest_acc1_z__max",
+        "mean_abs_shap": 0.010301
+      }
+    ],
+    "standing": [
+      {
+        "feature": "heart_rate__min",
+        "mean_abs_shap": 0.014331
+      },
+      {
+        "feature": "heart_rate__mean",
+        "mean_abs_shap": 0.014183
+      },
+      {
+        "feature": "imu_chest_acc1_y__min",
+        "mean_abs_shap": 0.01376
+      },
+      {
+        "feature": "heart_rate__energy",
+        "mean_abs_shap": 0.013443
+      },
+      {
+        "feature": "imu_chest_acc1_y__std",
+        "mean_abs_shap": 0.011953
+      },
+      {
+        "feature": "imu_chest_acc1_y__max",
+        "mean_abs_shap": 0.011678
+      },
+      {
+        "feature": "heart_rate__max",
+        "mean_abs_shap": 0.010825
+      },
+      {
+        "feature": "imu_chest_acc1_y__energy",
+        "mean_abs_shap": 0.010113
+      },
+      {
+        "feature": "imu_chest_acc1_z__mean",
+        "mean_abs_shap": 0.008278
+      },
+      {
+        "feature": "imu_hand_acc1_x__min",
+        "mean_abs_shap": 0.008094
+      }
+    ],
+    "walking": [
+      {
+        "feature": "imu_chest_acc1_y__max",
+        "mean_abs_shap": 0.017647
+      },
+      {
+        "feature": "imu_chest_acc1_z__mean",
+        "mean_abs_shap": 0.014446
+      },
+      {
+        "feature": "imu_chest_acc1_y__range",
+        "mean_abs_shap": 0.014152
+      },
+      {
+        "feature": "imu_hand_acc1_x__mean",
+        "mean_abs_shap": 0.013376
+      },
+      {
+        "feature": "imu_chest_acc1_y__std",
+        "mean_abs_shap": 0.012722
+      },
+      {
+        "feature": "imu_hand_acc1_x__max",
+        "mean_abs_shap": 0.012675
+      },
+      {
+        "feature": "imu_hand_acc1_x__energy",
+        "mean_abs_shap": 0.010818
+      },
+      {
+        "feature": "imu_hand_acc1_y__energy",
+        "mean_abs_shap": 0.010702
+      },
+      {
+        "feature": "imu_chest_acc1_y__energy",
+        "mean_abs_shap": 0.010302
+      },
+      {
+        "feature": "imu_hand_acc1_y__mean",
+        "mean_abs_shap": 0.010203
+      }
+    ],
+    "running": [
+      {
+        "feature": "imu_hand_acc1_y__energy",
+        "mean_abs_shap": 0.020224
+      },
+      {
+        "feature": "imu_hand_acc1_y__range",
+        "mean_abs_shap": 0.016512
+      },
+      {
+        "feature": "imu_hand_acc1_y__std",
+        "mean_abs_shap": 0.016354
+      },
+      {
+        "feature": "imu_chest_acc1_y__std",
+        "mean_abs_shap": 0.014946
+      },
+      {
+        "feature": "imu_chest_acc1_y__min",
+        "mean_abs_shap": 0.012
+      },
+      {
+        "feature": "imu_hand_acc1_y__max",
+        "mean_abs_shap": 0.010596
+      },
+      {
+        "feature": "imu_chest_acc1_y__energy",
+        "mean_abs_shap": 0.006049
+      },
+      {
+        "feature": "imu_chest_acc1_y__range",
+        "mean_abs_shap": 0.005741
+      },
+      {
+        "feature": "imu_hand_acc1_x__std",
+        "mean_abs_shap": 0.004884
+      },
+      {
+        "feature": "heart_rate__mean",
+        "mean_abs_shap": 0.004755
+      }
+    ],
+    "cycling": [
+      {
+        "feature": "imu_chest_acc1_z__mean",
+        "mean_abs_shap": 0.027475
+      },
+      {
+        "feature": "imu_chest_acc1_z__max",
+        "mean_abs_shap": 0.023531
+      },
+      {
+        "feature": "imu_chest_acc1_y__energy",
+        "mean_abs_shap": 0.022335
+      },
+      {
+        "feature": "imu_hand_acc1_z__mean",
+        "mean_abs_shap": 0.012219
+      },
+      {
+        "feature": "imu_hand_acc1_x__zero_crossing_rate",
+        "mean_abs_shap": 0.012189
+      },
+      {
+        "feature": "heart_rate__mean",
+        "mean_abs_shap": 0.010967
+      },
+      {
+        "feature": "imu_chest_acc1_z__min",
+        "mean_abs_shap": 0.010758
+      },
+      {
+        "feature": "heart_rate__max",
+        "mean_abs_shap": 0.010289
+      },
+      {
+        "feature": "heart_rate__energy",
+        "mean_abs_shap": 0.010288
+      },
+      {
+        "feature": "imu_chest_acc1_y__mean",
+        "mean_abs_shap": 0.009687
+      }
+    ],
+    "nordic_walking": [
+      {
+        "feature": "imu_hand_acc1_y__max",
+        "mean_abs_shap": 0.019694
+      },
+      {
+        "feature": "imu_hand_acc1_y__mean",
+        "mean_abs_shap": 0.017018
+      },
+      {
+        "feature": "imu_hand_acc1_y__energy",
+        "mean_abs_shap": 0.015839
+      },
+      {
+        "feature": "imu_hand_acc1_y__range",
+        "mean_abs_shap": 0.014586
+      },
+      {
+        "feature": "imu_hand_gyro_z__std",
+        "mean_abs_shap": 0.009547
+      },
+      {
+        "feature": "imu_chest_acc1_y__max",
+        "mean_abs_shap": 0.008741
+      },
+      {
+        "feature": "corr__imu_hand_acc1_y__imu_hand_acc1_z",
+        "mean_abs_shap": 0.007091
+      },
+      {
+        "feature": "imu_hand_gyro_x__energy",
+        "mean_abs_shap": 0.006955
+      },
+      {
+        "feature": "imu_hand_gyro_z__energy",
+        "mean_abs_shap": 0.006708
+      },
+      {
+        "feature": "imu_chest_acc1_y__std",
+        "mean_abs_shap": 0.006256
+      }
+    ],
+    "ascending_stairs": [
+      {
+        "feature": "imu_hand_acc1_z__mean",
+        "mean_abs_shap": 0.011337
+      },
+      {
+        "feature": "imu_chest_acc1_z__mean",
+        "mean_abs_shap": 0.011134
+      },
+      {
+        "feature": "imu_hand_acc1_z__energy",
+        "mean_abs_shap": 0.010621
+      },
+      {
+        "feature": "heart_rate__energy",
+        "mean_abs_shap": 0.010476
+      },
+      {
+        "feature": "heart_rate__max",
+        "mean_abs_shap": 0.010126
+      },
+      {
+        "feature": "heart_rate__mean",
+        "mean_abs_shap": 0.009683
+      },
+      {
+        "feature": "imu_chest_acc1_y__max",
+        "mean_abs_shap": 0.009503
+      },
+      {
+        "feature": "imu_chest_acc1_y__std",
+        "mean_abs_shap": 0.008589
+      },
+      {
+        "feature": "imu_chest_acc1_y__energy",
+        "mean_abs_shap": 0.008396
+      },
+      {
+        "feature": "imu_chest_acc1_y__min",
+        "mean_abs_shap": 0.008011
+      }
+    ],
+    "descending_stairs": [
+      {
+        "feature": "imu_chest_acc1_y__max",
+        "mean_abs_shap": 0.020478
+      },
+      {
+        "feature": "imu_chest_acc1_y__range",
+        "mean_abs_shap": 0.016161
+      },
+      {
+        "feature": "imu_chest_acc1_y__std",
+        "mean_abs_shap": 0.012546
+      },
+      {
+        "feature": "imu_chest_acc1_z__mean",
+        "mean_abs_shap": 0.011814
+      },
+      {
+        "feature": "imu_hand_acc1_y__energy",
+        "mean_abs_shap": 0.011702
+      },
+      {
+        "feature": "heart_rate__energy",
+        "mean_abs_shap": 0.010087
+      },
+      {
+        "feature": "imu_hand_acc1_y__mean",
+        "mean_abs_shap": 0.009908
+      },
+      {
+        "feature": "heart_rate__mean",
+        "mean_abs_shap": 0.008966
+      },
+      {
+        "feature": "imu_hand_acc1_z__mean",
+        "mean_abs_shap": 0.008777
+      },
+      {
+        "feature": "imu_hand_acc1_z__energy",
+        "mean_abs_shap": 0.008581
+      }
+    ],
+    "rope_jumping": [
+      {
+        "feature": "imu_chest_acc1_y__min",
+        "mean_abs_shap": 0.015935
+      },
+      {
+        "feature": "imu_chest_acc1_y__range",
+        "mean_abs_shap": 0.015467
+      },
+      {
+        "feature": "imu_chest_acc1_y__std",
+        "mean_abs_shap": 0.01441
+      },
+      {
+        "feature": "imu_hand_acc1_z__min",
+        "mean_abs_shap": 0.008165
+      },
+      {
+        "feature": "imu_chest_acc1_y__energy",
+        "mean_abs_shap": 0.008142
+      },
+      {
+        "feature": "imu_hand_acc1_y__energy",
+        "mean_abs_shap": 0.00748
+      },
+      {
+        "feature": "imu_hand_acc1_y__mean",
+        "mean_abs_shap": 0.00735
+      },
+      {
+        "feature": "imu_chest_acc1_y__max",
+        "mean_abs_shap": 0.006215
+      },
+      {
+        "feature": "imu_hand_acc1_z__std",
+        "mean_abs_shap": 0.005567
+      },
+      {
+        "feature": "heart_rate__mean",
+        "mean_abs_shap": 0.005402
+      }
+    ]
+  },
+  "limitations": [
+    "SHAP values reflect statistical associations in the training/test distribution, not causal biomechanics.",
+    "Window statistics (e.g., std, range, min, max, energy) are correlated; SHAP distributes credit across collinear features.",
+    "TreeExplainer is evaluated on a bounded sample of windows for tractable runtime.",
+    "PAMAP2 consists of 9 healthy adult participants; feature attributions may shift on unseen industrial worker populations."
+  ],
+  "generated_at": "2026-11-26T17:52:39.160910+00:00"
+}

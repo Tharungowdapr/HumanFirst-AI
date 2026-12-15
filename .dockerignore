@@ -1,0 +1,14 @@
+**/node_modules
+**/.next
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/*.db
+**/*.pyc
+.git
+.env
+ml/data/raw
+ml/data/processed
+docs
+playwright-report
+test-results

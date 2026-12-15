@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: humanfirst-ai-backend
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install .
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health/live
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: DATABASE_URL
+        sync: false # Set this to your Neon DB PostgreSQL connection string (postgresql://...?sslmode=require)
+      - key: AUTH_SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false # Set this to your Vercel frontend URL, e.g. https://humanfirst-ai.vercel.app
+      - key: SEED_DEMO_ON_STARTUP
+        value: "true"
+      - key: LOG_LEVEL
+        value: INFO
+      - key: METRICS_ENABLED
+        value: "true"

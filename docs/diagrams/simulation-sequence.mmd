@@ -1,0 +1,39 @@
+sequenceDiagram
+    participant U as Demo operator
+    participant UI as Next.js
+    participant API as FastAPI
+    participant SM as SimulationManager
+    participant SIM as Background tick task
+    participant AI as Ingestion + AI
+    participant DB as Database
+    participant WS as WebSocket clients
+
+    U->>UI: Start scenario
+    UI->>API: POST /simulation/start
+    API->>SM: start(config, seed, org)
+    SM->>DB: create session + session-scoped workers/devices
+    SM->>SIM: create_task(_run)
+    API-->>UI: session_id
+
+    loop each tick
+        SIM->>SIM: generate_tick(10 channels, SIMULATED)
+        SIM->>AI: ingest_batch(readings)
+        AI->>DB: readings + assessments + alerts + recommendations
+        AI->>WS: broadcast assessment.created
+        SIM->>DB: increment events_generated
+    end
+
+    U->>UI: Stop
+    UI->>API: POST /simulation/{id}/stop
+    API->>SM: set_status(STOPPED)
+    SM->>SIM: cancel()
+    SM->>SIM: await task drain
+    SM->>DB: commit STOPPED status
+    API-->>UI: stopped
+
+    U->>UI: Reset with confirm
+    UI->>API: POST /simulation/{id}/reset?confirm=true
+    API->>SM: reset()
+    SM->>DB: delete session-scoped telemetry and identities
+    SM->>DB: delete session
+    API-->>UI: deleted=true

@@ -1,0 +1,445 @@
+{
+  "model_type": "random_forest",
+  "n_samples_explained": 200,
+  "features": [
+    {
+      "rank": 1,
+      "feature": "imu_chest_acc1_z__mean",
+      "mean_abs_shap": 0.014013,
+      "model_importance": 0.050066
+    },
+    {
+      "rank": 2,
+      "feature": "imu_chest_acc1_y__max",
+      "mean_abs_shap": 0.011226,
+      "model_importance": 0.040894
+    },
+    {
+      "rank": 3,
+      "feature": "imu_chest_acc1_y__energy",
+      "mean_abs_shap": 0.010717,
+      "model_importance": 0.040752
+    },
+    {
+      "rank": 4,
+      "feature": "heart_rate__energy",
+      "mean_abs_shap": 0.010624,
+      "model_importance": 0.02883
+    },
+    {
+      "rank": 5,
+      "feature": "heart_rate__mean",
+      "mean_abs_shap": 0.010429,
+      "model_importance": 0.029343
+    },
+    {
+      "rank": 6,
+      "feature": "imu_chest_acc1_y__std",
+      "mean_abs_shap": 0.010066,
+      "model_importance": 0.03543
+    },
+    {
+      "rank": 7,
+      "feature": "imu_chest_acc1_z__max",
+      "mean_abs_shap": 0.00958,
+      "model_importance": 0.038735
+    },
+    {
+      "rank": 8,
+      "feature": "imu_chest_acc1_y__min",
+      "mean_abs_shap": 0.009324,
+      "model_importance": 0.037407
+    },
+    {
+      "rank": 9,
+      "feature": "heart_rate__min",
+      "mean_abs_shap": 0.009224,
+      "model_importance": 0.023343
+    },
+    {
+      "rank": 10,
+      "feature": "heart_rate__max",
+      "mean_abs_shap": 0.008862,
+      "model_importance": 0.028183
+    },
+    {
+      "rank": 11,
+      "feature": "imu_chest_acc1_y__range",
+      "mean_abs_shap": 0.008561,
+      "model_importance": 0.039819
+    },
+    {
+      "rank": 12,
+      "feature": "imu_hand_acc1_y__energy",
+      "mean_abs_shap": 0.008502,
+      "model_importance": 0.03479
+    },
+    {
+      "rank": 13,
+      "feature": "imu_chest_acc1_z__min",
+      "mean_abs_shap": 0.008469,
+      "model_importance": 0.034627
+    },
+    {
+      "rank": 14,
+      "feature": "imu_hand_acc1_y__max",
+      "mean_abs_shap": 0.006528,
+      "model_importance": 0.033688
+    },
+    {
+      "rank": 15,
+      "feature": "imu_hand_acc1_x__mean",
+      "mean_abs_shap": 0.006301,
+      "model_importance": 0.023073
+    },
+    {
+      "rank": 16,
+      "feature": "imu_hand_acc1_y__range",
+      "mean_abs_shap": 0.006252,
+      "model_importance": 0.032153
+    },
+    {
+      "rank": 17,
+      "feature": "imu_hand_acc1_y__mean",
+      "mean_abs_shap": 0.006207,
+      "model_importance": 0.020804
+    },
+    {
+      "rank": 18,
+      "feature": "imu_hand_acc1_x__energy",
+      "mean_abs_shap": 0.005645,
+      "model_importance": 0.0206
+    },
+    {
+      "rank": 19,
+      "feature": "imu_hand_acc1_z__mean",
+      "mean_abs_shap": 0.005066,
+      "model_importance": 0.018603
+    },
+    {
+      "rank": 20,
+      "feature": "imu_hand_acc1_x__max",
+      "mean_abs_shap": 0.004889,
+      "model_importance": 0.019869
+    },
+    {
+      "rank": 21,
+      "feature": "imu_chest_acc1_y__mean",
+      "mean_abs_shap": 0.004614,
+      "model_importance": 0.016859
+    },
+    {
+      "rank": 22,
+      "feature": "imu_chest_acc1_z__energy",
+      "mean_abs_shap": 0.004596,
+      "model_importance": 0.016237
+    },
+    {
+      "rank": 23,
+      "feature": "imu_hand_acc1_z__energy",
+      "mean_abs_shap": 0.004562,
+      "model_importance": 0.014784
+    },
+    {
+      "rank": 24,
+      "feature": "imu_hand_acc1_x__min",
+      "mean_abs_shap": 0.004487,
+      "model_importance": 0.017038
+    },
+    {
+      "rank": 25,
+      "feature": "imu_hand_acc1_y__std",
+      "mean_abs_shap": 0.004203,
+      "model_importance": 0.020653
+    },
+    {
+      "rank": 26,
+      "feature": "imu_hand_gyro_z__std",
+      "mean_abs_shap": 0.003966,
+      "model_importance": 0.013696
+    },
+    {
+      "rank": 27,
+      "feature": "imu_chest_acc1_z__std",
+      "mean_abs_shap": 0.003825,
+      "model_importance": 0.013909
+    },
+    {
+      "rank": 28,
+      "feature": "imu_chest_acc1_x__range",
+      "mean_abs_shap": 0.00353,
+      "model_importance": 0.009612
+    },
+    {
+      "rank": 29,
+      "feature": "imu_chest_acc1_x__std",
+      "mean_abs_shap": 0.003505,
+      "model_importance": 0.009411
+    },
+    {
+      "rank": 30,
+      "feature": "imu_hand_acc1_x__std",
+      "mean_abs_shap": 0.003185,
+      "model_importance": 0.009813
+    },
+    {
+      "rank": 31,
+      "feature": "imu_hand_acc1_x__range",
+      "mean_abs_shap": 0.002792,
+      "model_importance": 0.009077
+    },
+    {
+      "rank": 32,
+      "feature": "imu_hand_gyro_z__energy",
+      "mean_abs_shap": 0.002683,
+      "model_importance": 0.009169
+    },
+    {
+      "rank": 33,
+      "feature": "imu_hand_acc1_z__min",
+      "mean_abs_shap": 0.002668,
+      "model_importance": 0.013442
+    },
+    {
+      "rank": 34,
+      "feature": "imu_hand_acc1_x__zero_crossing_rate",
+      "mean_abs_shap": 0.002668,
+      "model_importance": 0.01135
+    },
+    {
+      "rank": 35,
+      "feature": "imu_hand_gyro_x__energy",
+      "mean_abs_shap": 0.002242,
+      "model_importance": 0.007776
+    },
+    {
+      "rank": 36,
+      "feature": "imu_chest_acc1_z__range",
+      "mean_abs_shap": 0.002146,
+      "model_importance": 0.010816
+    },
+    {
+      "rank": 37,
+      "feature": "imu_hand_acc1_z__max",
+      "mean_abs_shap": 0.001939,
+      "model_importance": 0.007621
+    },
+    {
+      "rank": 38,
+      "feature": "imu_hand_gyro_x__std",
+      "mean_abs_shap": 0.001909,
+      "model_importance": 0.006882
+    },
+    {
+      "rank": 39,
+      "feature": "imu_hand_gyro_z__range",
+      "mean_abs_shap": 0.001782,
+      "model_importance": 0.006387
+    },
+    {
+      "rank": 40,
+      "feature": "imu_hand_acc1_z__std",
+      "mean_abs_shap": 0.001776,
+      "model_importance": 0.008883
+    },
+    {
+      "rank": 41,
+      "feature": "imu_chest_acc1_x__min",
+      "mean_abs_shap": 0.001771,
+      "model_importance": 0.007527
+    },
+    {
+      "rank": 42,
+      "feature": "imu_hand_gyro_z__max",
+      "mean_abs_shap": 0.001701,
+      "model_importance": 0.006028
+    },
+    {
+      "rank": 43,
+      "feature": "imu_chest_acc1_x__max",
+      "mean_abs_shap": 0.001659,
+      "model_importance": 0.006249
+    },
+    {
+      "rank": 44,
+      "feature": "corr__imu_hand_acc1_y__imu_hand_acc1_z",
+      "mean_abs_shap": 0.001587,
+      "model_importance": 0.007724
+    },
+    {
+      "rank": 45,
+      "feature": "imu_chest_acc1_x__zero_crossing_rate",
+      "mean_abs_shap": 0.001408,
+      "model_importance": 0.005551
+    },
+    {
+      "rank": 46,
+      "feature": "imu_hand_gyro_z__min",
+      "mean_abs_shap": 0.001362,
+      "model_importance": 0.005065
+    },
+    {
+      "rank": 47,
+      "feature": "imu_hand_gyro_y__std",
+      "mean_abs_shap": 0.001313,
+      "model_importance": 0.005014
+    },
+    {
+      "rank": 48,
+      "feature": "imu_chest_acc1_x__mean",
+      "mean_abs_shap": 0.001284,
+      "model_importance": 0.008226
+    },
+    {
+      "rank": 49,
+      "feature": "imu_hand_acc1_z__zero_crossing_rate",
+      "mean_abs_shap": 0.001236,
+      "model_importance": 0.0052
+    },
+    {
+      "rank": 50,
+      "feature": "imu_chest_acc1_x__energy",
+      "mean_abs_shap": 0.001149,
+      "model_importance": 0.005425
+    },
+    {
+      "rank": 51,
+      "feature": "imu_hand_gyro_y__energy",
+      "mean_abs_shap": 0.001138,
+      "model_importance": 0.005431
+    },
+    {
+      "rank": 52,
+      "feature": "imu_chest_acc1_z__zero_crossing_rate",
+      "mean_abs_shap": 0.001092,
+      "model_importance": 0.00444
+    },
+    {
+      "rank": 53,
+      "feature": "corr__imu_hand_acc1_x__imu_hand_acc1_y",
+      "mean_abs_shap": 0.001082,
+      "model_importance": 0.003414
+    },
+    {
+      "rank": 54,
+      "feature": "imu_hand_acc1_z__range",
+      "mean_abs_shap": 0.001058,
+      "model_importance": 0.004593
+    },
+    {
+      "rank": 55,
+      "feature": "imu_hand_gyro_y__range",
+      "mean_abs_shap": 0.001049,
+      "model_importance": 0.005182
+    },
+    {
+      "rank": 56,
+      "feature": "imu_hand_gyro_x__mean",
+      "mean_abs_shap": 0.001046,
+      "model_importance": 0.006094
+    },
+    {
+      "rank": 57,
+      "feature": "imu_hand_acc1_y__min",
+      "mean_abs_shap": 0.001045,
+      "model_importance": 0.005177
+    },
+    {
+      "rank": 58,
+      "feature": "imu_hand_gyro_y__min",
+      "mean_abs_shap": 0.000851,
+      "model_importance": 0.003585
+    },
+    {
+      "rank": 59,
+      "feature": "imu_hand_gyro_x__range",
+      "mean_abs_shap": 0.000838,
+      "model_importance": 0.003408
+    },
+    {
+      "rank": 60,
+      "feature": "heart_rate__std",
+      "mean_abs_shap": 0.000815,
+      "model_importance": 0.003499
+    },
+    {
+      "rank": 61,
+      "feature": "imu_hand_gyro_x__max",
+      "mean_abs_shap": 0.0007,
+      "model_importance": 0.002391
+    },
+    {
+      "rank": 62,
+      "feature": "imu_hand_gyro_z__zero_crossing_rate",
+      "mean_abs_shap": 0.000689,
+      "model_importance": 0.002214
+    },
+    {
+      "rank": 63,
+      "feature": "imu_hand_gyro_y__zero_crossing_rate",
+      "mean_abs_shap": 0.000686,
+      "model_importance": 0.002547
+    },
+    {
+      "rank": 64,
+      "feature": "imu_hand_gyro_y__max",
+      "mean_abs_shap": 0.000685,
+      "model_importance": 0.002656
+    },
+    {
+      "rank": 65,
+      "feature": "imu_hand_gyro_y__mean",
+      "mean_abs_shap": 0.000646,
+      "model_importance": 0.004099
+    },
+    {
+      "rank": 66,
+      "feature": "imu_hand_gyro_x__min",
+      "mean_abs_shap": 0.000634,
+      "model_importance": 0.003054
+    },
+    {
+      "rank": 67,
+      "feature": "heart_rate__range",
+      "mean_abs_shap": 0.000592,
+      "model_importance": 0.002563
+    },
+    {
+      "rank": 68,
+      "feature": "imu_hand_acc1_y__zero_crossing_rate",
+      "mean_abs_shap": 0.000425,
+      "model_importance": 0.002258
+    },
+    {
+      "rank": 69,
+      "feature": "imu_chest_acc1_y__zero_crossing_rate",
+      "mean_abs_shap": 0.000393,
+      "model_importance": 0.001598
+    },
+    {
+      "rank": 70,
+      "feature": "corr__imu_hand_acc1_x__imu_hand_acc1_z",
+      "mean_abs_shap": 0.000387,
+      "model_importance": 0.002141
+    },
+    {
+      "rank": 71,
+      "feature": "imu_hand_gyro_x__zero_crossing_rate",
+      "mean_abs_shap": 0.000251,
+      "model_importance": 0.00108
+    },
+    {
+      "rank": 72,
+      "feature": "heart_rate__zero_crossing_rate",
+      "mean_abs_shap": 0.000239,
+      "model_importance": 0.000724
+    },
+    {
+      "rank": 73,
+      "feature": "imu_hand_gyro_z__mean",
+      "mean_abs_shap": 0.000225,
+      "model_importance": 0.001421
+    }
+  ],
+  "generated_at": "2026-11-26T17:52:39.153906+00:00"
+}

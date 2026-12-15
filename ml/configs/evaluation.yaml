@@ -1,0 +1,34 @@
+# Evaluation Configuration — HumanFirst AI
+
+evaluation:
+  features_path: "data/processed/features.parquet"
+  artifacts_dir: "artifacts"
+  reports_dir: "reports"
+  test_subjects: [107, 108]
+  fallback_test_fraction: 0.25
+  random_state: 42
+
+metrics:
+  primary: "macro_f1"
+  compute:
+    - "accuracy"
+    - "macro_precision"
+    - "macro_recall"
+    - "macro_f1"
+    - "weighted_f1"
+    - "per_class"
+    - "confusion_matrix"
+
+latency:
+  warmup_runs: 10
+  benchmark_runs: 200
+  target_p95_ms: 15.0
+
+thresholds:
+  min_accuracy: 0.75
+  min_macro_f1: 0.70
+
+outputs:
+  metrics_json: "reports/metrics.json"
+  confusion_matrix_png: "reports/confusion_matrix.png"
+  classification_report_txt: "reports/classification_report.txt"

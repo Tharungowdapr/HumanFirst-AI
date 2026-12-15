@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HumanFirst AI — finished UI</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: #0b1120; color: #e2e8f0; }
+    body { margin: 0; padding: 32px; background: radial-gradient(circle at 20% 0%, #172554 0, #0b1120 45%); }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
+    p { margin: 0 0 24px; color: #94a3b8; line-height: 1.6; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 20px; }
+    figure { margin: 0; border: 1px solid #1e293b; border-radius: 14px; overflow: hidden; background: #0f172a; box-shadow: 0 12px 30px #0006; }
+    figure img { display: block; width: 100%; height: auto; }
+    figcaption { padding: 12px 16px; font-size: 14px; color: #cbd5e1; border-top: 1px solid #1e293b; }
+    a { color: #93c5fd; }
+  </style>
+</head>
+<body>
+  <h1>HumanFirst AI — finished dark-mode UI</h1>
+  <p>Five captured screens from the running local app. All generated values are labelled SIMULATED; risk values are heuristic indicators, not clinical or safety assessments.</p>
+  <div class="grid">
+    <figure><a href="01-overview.png"><img src="01-overview.png" alt="Intro dashboard" /></a><figcaption>1. Overview — goals, pipeline and persisted signals</figcaption></figure>
+    <figure><a href="02-model.png"><img src="02-model.png" alt="Model details" /></a><figcaption>2. Model — data, metrics, F1 and SHAP explainability</figcaption></figure>
+    <figure><a href="03-simulation.png"><img src="03-simulation.png" alt="Live simulation" /></a><figcaption>3. Live Simulation — bounded run, live events and session control</figcaption></figure>
+    <figure><a href="04-worker-explanation.png"><img src="04-worker-explanation.png" alt="Worker explanation" /></a><figcaption>4. Worker explanation — observations, features, rules and reason codes</figcaption></figure>
+    <figure><a href="05-quality.png"><img src="05-quality.png" alt="Quality and verification" /></a><figcaption>5. Quality — verified checks, coverage, gates and smoke evidence</figcaption></figure>
+  </div>
+</body>
+</html>
