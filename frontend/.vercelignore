@@ -1,0 +1,10 @@
+node_modules
+.next
+backend
+ml
+docs
+scripts
+.git
+.github
+*.db
+*.sqlite
