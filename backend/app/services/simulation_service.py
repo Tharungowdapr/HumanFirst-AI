@@ -173,7 +173,7 @@ class SimulationManager:
                 id=sw.worker_id,
                 org_id=org_id,
                 dept_id=dept_rows[i % len(dept_rows)].id,
-                employee_id=f"SIM-{seed}-{i:04d}",
+                employee_id=f"SIM-{session_id.hex[:6]}-{seed}-{i:04d}",
                 display_name=sw.display_name,
                 is_simulated=True,
                 simulation_session_id=session_id,
