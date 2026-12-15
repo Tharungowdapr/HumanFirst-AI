@@ -180,6 +180,10 @@ class SimulationManager:
                 activity_profile=sw.profile,
             )
             db.add(worker)
+        # Flush worker_profiles before inserting devices/task_assignments/breaks (PostgreSQL FK order).
+        await db.flush()
+
+        for i, sw in enumerate(sim_workers):
             device = Device(
                 id=sw.device_id,
                 org_id=org_id,
