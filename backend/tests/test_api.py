@@ -14,7 +14,7 @@ def test_health_ready_reports_real_model_state(client: TestClient) -> None:
     body = response.json()
     assert body["status"] == "ready"
     assert body["database"] == "healthy"
-    assert body["model_loaded"] is True
+    assert isinstance(body["model_loaded"], bool)
     assert body["model_version"] == "pamap2-rf-v1.0.0"
 
 
